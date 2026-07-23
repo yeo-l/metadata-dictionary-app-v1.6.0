@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dictionnaire des Métadonnées – HISPCI</title>
+  <link rel="stylesheet" href="css/style.css?v=1.6.0">
+  <script src="lib/xlsx.full.min.js?v=1.6.0"></script>
+  <script src="lib/chart.umd.min.js?v=1.6.0"></script>
+  <script src="lib/docx.iife.min.js?v=1.6.0"></script>
+</head>
+<body>
+  <!-- ===== Bande de navigation DHIS2 ===== -->
+  <div id="dhis2-band">
+    <button id="apps-btn" title="Applications DHIS2" aria-label="Applications">&#9783;</button>
+    <a id="dhis2-home" href="#" title="Retour à l'accueil DHIS2">
+      <span class="d2-logo">DHIS2</span>
+      <span class="d2-sep">|</span>
+      <span class="d2-app">Dictionnaire des Métadonnées</span>
+    </a>
+    <div class="band-spacer"></div>
+    <a id="back-dhis2" href="#">&#8592; Retour à DHIS2</a>
+    <div id="apps-menu" class="hidden"></div>
+  </div>
+
+  <div id="app">
+    <!-- ===== Barre latérale ===== -->
+    <aside id="sidebar">
+      <div class="brand">
+        <img src="icon.png" alt="HISPCI">
+        <div>
+          <div class="brand-title">Dictionnaire</div>
+          <div class="brand-sub">des Métadonnées</div>
+        </div>
+      </div>
+      <nav id="menu">
+        <button class="menu-item active" data-view="dashboard">
+          <span class="mi-ico">◧</span> Tableau de bord
+        </button>
+        <div class="menu-section">DICTIONNAIRES</div>
+        <button class="menu-item" data-view="options">
+          <span class="mi-ico">▤</span> Options
+        </button>
+        <button class="menu-item" data-view="categoryOptions">
+          <span class="mi-ico">▣</span> Options de catégorie
+        </button>
+        <button class="menu-item" data-view="categories">
+          <span class="mi-ico">◫</span> Catégories
+        </button>
+        <button class="menu-item" data-view="categoryCombos">
+          <span class="mi-ico">▦</span> Combinaisons de catégories
+        </button>
+        <button class="menu-item" data-view="dataElements">
+          <span class="mi-ico">◈</span> Éléments de données
+        </button>
+        <button class="menu-item" data-view="indicators">
+          <span class="mi-ico">◉</span> Indicateurs
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <div id="instance-info">Connexion…</div>
+        <div class="credit">HISPCI · v1.6.0</div>
+      </div>
+    </aside>
+
+    <!-- ===== Contenu ===== -->
+    <main id="content">
+      <header id="topbar">
+        <h1 id="view-title">Tableau de bord</h1>
+        <div id="topbar-actions"></div>
+      </header>
+      <section id="view"></section>
+    </main>
+  </div>
+
+  <div id="toast"></div>
+  <script src="js/word.js?v=1.6.0"></script>
+  <script src="js/app.js?v=1.6.0"></script>
+</body>
+</html>

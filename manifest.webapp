@@ -1,0 +1,22 @@
+{
+  "version": "1.6.0",
+  "name": "Dictionnaire des Métadonnées",
+  "description": "Dictionnaire des métadonnées DHIS2 (options, catégories, éléments de données, indicateurs) : recherche, tableau de bord dynamique, 100 dernières métadonnées, export Excel par thématique ou complet. Développé par HISPCI.",
+  "launch_path": "index.html",
+  "appType": "APP",
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "developer": {
+    "name": "HISPCI",
+    "url": "https://hispci.org"
+  },
+  "default_locale": "fr",
+  "activities": {
+    "dhis": {
+      "href": "*"
+    }
+  }
+}
